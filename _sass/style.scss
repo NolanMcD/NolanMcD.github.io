@@ -361,7 +361,7 @@ html[data-theme="dark"] .archive-project { --archive-accent: #84d0d9; }
 .resume-entry li { margin: .22rem 0; padding-left: .15rem; }
 .resume-columns { display: grid; grid-template-columns: .8fr 1.35fr; gap: 1.4rem; }
 .resume-skills, .resume-skills div { margin: 0; }
-.resume-skills div { display: grid; grid-template-columns: 86px 1fr; gap: .4rem; margin-bottom: .25rem; }
+.resume-skills div { display: grid; grid-template-columns: minmax(0, 8.5rem) minmax(0, 1fr); gap: .65rem; margin-bottom: .25rem; }
 .resume-skills dt { font-weight: 800; }
 .resume-skills dd { margin: 0; }
 .resume-final p { margin: .3rem 0; }
