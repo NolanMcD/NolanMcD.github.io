@@ -16,6 +16,17 @@
     });
   }
   form.addEventListener('submit', event => { event.preventDefault(); const data = new FormData(form); entries.unshift(Object.fromEntries(data.entries())); save(); render(); form.reset(); });
+  document.querySelectorAll('.sea-save-job').forEach(button => button.addEventListener('click', () => {
+    const {company, role, url, next} = button.dataset;
+    const message = document.getElementById('sea-shortlist-notice');
+    if (entries.some(entry => entry.url === url || (entry.company.toLowerCase() === company.toLowerCase() && entry.role.toLowerCase() === role.toLowerCase()))) {
+      message.textContent = `${role} at ${company} is already in your tracker.`;
+      return;
+    }
+    entries.unshift({company, role, url, next, status: 'Researching', date: ''});
+    save(); render();
+    message.textContent = `${role} at ${company} added to your tracker as Researching.`;
+  }));
   const fields = ['income', 'housing', 'other', 'savings'].map(name => document.getElementById('sea-' + name));
   function budget() { const values = fields.map(field => Number(field.value) || 0); document.getElementById('sea-result').textContent = fields.every(field => !field.value) ? 'Enter estimates to calculate your monthly remainder.' : 'Monthly remainder: ' + new Intl.NumberFormat('en-US', {style:'currency',currency:'USD',maximumFractionDigits:0}).format(values[0] - values[1] - values[2] - values[3]); }
   fields.forEach(field => field.addEventListener('input', budget)); render();
