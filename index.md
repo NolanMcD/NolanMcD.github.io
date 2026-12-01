@@ -44,6 +44,14 @@ description: Nolan McDermott's latest movie reviews, writing, adventures, and pe
       <span class="home-expedition__caption"><span>From the water</span><strong>Circumnavigating the Florida Keys <span aria-hidden="true">&rarr;</span></strong></span>
     </a>
   </figure>
+  <figure class="home-expedition home-screenplays">
+    <a class="home-expedition__link" href="{{ '/screenplays/' | relative_url }}" aria-label="Explore screenplays">
+      <span class="home-expedition__photos">
+        <img src="{{ '/assets/images/screenplays/yellowstone-fever.png' | relative_url }}" alt="Yellowstone Fever screenplay cover by Nolan McDermott, draft 2" width="768" height="960">
+      </span>
+      <span class="home-expedition__caption"><span>From the page</span><strong>Screenplays <span aria-hidden="true">&rarr;</span></strong></span>
+    </a>
+  </figure>
   </div>
 </section>
 
