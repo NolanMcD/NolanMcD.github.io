@@ -19,7 +19,7 @@
     },
     {
       camera: 'desk', label: 'PRIMARY DESK / CAM 08', note: 'Employment update attached before the officer finishes the question.', status: 'LINKED RECORD FOUND',
-      html: `<p class="bm-customs-code">02 / LINKED INFORMATION</p><h2 tabindex="-1">Employment record.</h2><blockquote><p>“What do you do?”</p><p>“Between things.”</p></blockquote><dl><dt>Previous role</dt><dd>Head of Artificial Intelligence</dd><dt>Latest status</dt><dd>Position eliminated</dd><dt>Approvals</dt><dd>Personnel · Finance · Compliance</dd></dl><p class="bm-customs-alert">All three approvals carry the same timestamp.</p><p>Ewen has not mentioned his employer.</p>${button('next', 'Open equipment record')}`
+      html: `<p class="bm-customs-code">02 / LINKED INFORMATION</p><h2 tabindex="-1">Employment record.</h2><blockquote><p>“What do you do?”</p><p>“Between things.”</p></blockquote><dl><dt>Previous role</dt><dd>Software Engineer</dd><dt>Latest status</dt><dd>Position eliminated</dd><dt>Approvals</dt><dd>Personnel · Finance · Compliance</dd></dl><p class="bm-customs-alert">All three approvals carry the same timestamp.</p><p>Ewen has not mentioned his employer.</p>${button('next', 'Open equipment record')}`
     },
     {
       camera: 'baggage', label: 'BAGGAGE RECORD / IMAGE 01', note: 'Personal electronics. Sporting equipment. Description awaiting acceptance.', status: 'DESCRIPTION PENDING',

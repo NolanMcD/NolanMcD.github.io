@@ -3,7 +3,7 @@
   if (new URLSearchParams(window.location.search).get('story') !== 'blood-manatees') return;
   const $ = id => document.getElementById(id);
   const screen = $('screen');
-  const state = { step: 0, seat: '31A', bags: 1, busy: false };
+  const state = { step: 0, seat: '31A', bags: 2, busy: false };
   const steps = ['Welcome', 'Identification', 'Destination', 'Seat selection', 'Baggage', 'Payment', 'Ticket issued'];
   let timer;
   document.title = 'Blood Manatees · Shannon ticket terminal';
@@ -55,7 +55,7 @@
       timer = window.setTimeout(() => { state.busy = false; state.step = 6; render(true); }, 1400);
     } else { state.step += 1; render(true); }
   }
-  function reset() { window.clearTimeout(timer); Object.assign(state, { step: 0, seat: '31A', bags: 1, busy: false }); render(true); }
+  function reset() { window.clearTimeout(timer); Object.assign(state, { step: 0, seat: '31A', bags: 2, busy: false }); render(true); }
   screen.addEventListener('click', event => {
     const control = event.target.closest('button');
     if (!control || control.disabled || state.busy) return;
