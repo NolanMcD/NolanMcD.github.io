@@ -22,6 +22,7 @@
 .running-home { display: grid; grid-template-columns: minmax(0, 1fr) repeat(3, minmax(0, 230px)); align-items: center; gap: 1.25rem; }
 .running-home .home-shortcuts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .home-expedition { margin: 0; min-width: 0; border: 1px solid var(--site-line); border-radius: 7px; overflow: hidden; background: var(--site-surface); }
+.home-screenplays { width: 100%; max-width: 230px; justify-self: center; }
 .home-expedition__link { display: block; color: var(--site-ink); text-decoration: none; }
 .home-expedition__link:focus-visible { outline: 3px solid var(--site-ink); outline-offset: -3px; }
 .home-expedition__photos { display: block; position: relative; aspect-ratio: 1086 / 1448; overflow: hidden; }
