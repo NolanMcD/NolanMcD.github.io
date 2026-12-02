@@ -3,7 +3,7 @@ title: "My top directors of all time, two ways"
 date: 2026-11-05
 layout: post
 categories: [movies, data]
-excerpt: "Spielberg has collected the most stars from me. Nolan has the highest average. Here are 18 directors, 216 films, and two ways to sort them."
+excerpt: "Spielberg has collected the most stars from me. Nolan has the highest average. Here are 18 directors, 218 films, and two ways to sort them."
 ---
 
 I have been ranking individual directors' movies on Letterboxd for years. Put all those lists together, and I can finally ask a slightly different question: which directors have I given the most stars to?
@@ -54,7 +54,7 @@ Scroll through the directors below, or switch the order to see who rises when ev
         </div>
         <a class="dr-poster" href="{{ favorite.url }}" aria-label="{{ favorite.title | escape }} on Letterboxd"><span>{{ favorite.title }}</span>{% if images.poster %}<img src="{{ images.poster.url | escape }}" alt="{{ favorite.title | escape }} poster" loading="lazy" width="120" height="180" referrerpolicy="no-referrer">{% endif %}</a>
       </div>
-      <details class="dr-films"><summary>All {{ director.count }} films and my ratings</summary><p>In my Letterboxd list order.</p><ol>
+      <details class="dr-films"><summary>All {{ director.count }} films and my ratings</summary><p>In my exported Letterboxd list order, followed by later additions.</p><ol>
         {% for film in director.films %}<li><a href="{{ film.url }}">{{ film.title }} <small>({{ film.year }})</small></a><strong>{{ film.rating | round: 1 }} <span aria-label="stars">★</span></strong></li>{% endfor %}
       </ol></details>
       <details class="dr-credits"><summary>Image credits</summary><ul>{% for item in images %}{% assign credit = item[1] %}<li><a href="{{ credit.source | escape }}">{{ item[0] | capitalize }} source</a>{% if credit.artist != '' %} · {{ credit.artist | escape }}{% endif %} · {% if credit.licenseUrl != '' %}<a href="{{ credit.licenseUrl | escape }}">{{ credit.license | escape }}</a>{% else %}{{ credit.license | escape }}{% endif %}{% if item[0] == 'portrait' %}. Cropped to fit.{% endif %}</li>{% endfor %}</ul></details>
@@ -71,7 +71,7 @@ Each film contributes one rating, regardless of how many times I have watched it
 
 Equal scores share a rank. Within a tie, the other measure decides display order, then the director's name. My ordering of a director's individual films stays exactly as it was in the exported list, even when two films have the same star rating.
 
-The numbers use my Letterboxd ratings export, supplemented by Film Diary ratings for *Barry Lyndon*, *Eyes Wide Shut*, and *Lolita*. *Paths of Glory* includes my four-star rating from November 5. Franchise, studio, author, and recommendation lists are excluded.
+The numbers use my Letterboxd ratings export, supplemented by Film Diary ratings for *Barry Lyndon*, *Eyes Wide Shut*, and *Lolita*. *Paths of Glory* includes my four-star rating from November 5. On December 1, I added *The Further Adventures of Cliff Booth* (four stars) and *Alien³* (two stars); they appear after the exported Fincher list until I rank them. Franchise, studio, author, and recommendation lists are excluded.
 
 ## What I take from it
 

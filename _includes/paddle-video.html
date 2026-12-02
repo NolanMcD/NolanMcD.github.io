@@ -1,0 +1,6 @@
+<figure class="route-video">
+  <div class="route-video-player">
+    <iframe src="https://www.youtube-nocookie.com/embed/{{ include.id | escape }}" title="{{ include.title | escape }}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+  </div>
+  <figcaption><a href="https://www.youtube.com/watch?v={{ include.id | escape }}">{{ include.title | escape }}</a></figcaption>
+</figure>

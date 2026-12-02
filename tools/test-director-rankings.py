@@ -18,8 +18,9 @@ class DirectorRankingsTests(unittest.TestCase):
         rows = data['directors']
         by_id = {d['id']: d for d in rows}
         self.assertEqual(len(rows), 18)
-        self.assertEqual(data['filmCount'], 216)
-        self.assertEqual(data['totalStars'], 759)
+        self.assertEqual(data['filmCount'], 218)
+        self.assertEqual(data['totalStars'], 765)
+        self.assertEqual((by_id['fincher']['count'], by_id['fincher']['total']), (13, 45))
         self.assertEqual(rows[0]['name'], 'Steven Spielberg')
         self.assertEqual((rows[0]['total'], rows[0]['count']), (74, 21))
         self.assertEqual(by_id['hitchcock']['total'], 73)
@@ -52,12 +53,12 @@ class DirectorRankingsTests(unittest.TestCase):
                     'Position,Name,Year,URL,Description\n1,Alternate Title,2000,https://boxd.it/test,\n', encoding='utf-8')
             ratings = folder / 'ratings.csv'
             ratings.write_text('Date,Name,Year,Letterboxd URI,Rating\n2026-11-05,Original Title,2000,https://boxd.it/test,4.5\n', encoding='utf-8')
-            data = builder.build(folder, ratings)
+            data = builder.build(folder, ratings, include_owner_additions=False)
             self.assertTrue(all(d['average'] == 4.5 for d in data['directors']))
             self.assertTrue(all(d['totalRank'] == 1 for d in data['directors']))
             ratings.write_text('Date,Name,Year,Letterboxd URI,Rating\n', encoding='utf-8')
             with self.assertRaisesRegex(ValueError, 'Missing rating'):
-                builder.build(folder, ratings)
+                builder.build(folder, ratings, include_owner_additions=False)
 
 
 if __name__ == '__main__':

@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-05",
+  "asOf": "2026-12-01",
   "directors": [
     {
       "id": "spielberg",
@@ -181,7 +181,7 @@
         }
       ],
       "totalRank": 1,
-      "averageRank": 9
+      "averageRank": 8
     },
     {
       "id": "hitchcock",
@@ -851,7 +851,125 @@
         }
       ],
       "totalRank": 6,
-      "averageRank": 8
+      "averageRank": 7
+    },
+    {
+      "id": "fincher",
+      "name": "David Fincher",
+      "listUrl": "https://boxd.it/qdtGG",
+      "filmArticle": "The Social Network",
+      "count": 13,
+      "total": 45.0,
+      "average": 3.4615384615384617,
+      "fiveStars": 1,
+      "films": [
+        {
+          "position": 1,
+          "title": "The Social Network",
+          "year": 2010,
+          "url": "https://boxd.it/17ue",
+          "rating": 5.0,
+          "ratingSource": "ratings-export"
+        },
+        {
+          "position": 2,
+          "title": "Se7en",
+          "year": 1995,
+          "url": "https://boxd.it/29zs",
+          "rating": 4.0,
+          "ratingSource": "ratings-export"
+        },
+        {
+          "position": 3,
+          "title": "The Girl with the Dragon Tattoo",
+          "year": 2011,
+          "url": "https://boxd.it/2Pa",
+          "rating": 4.0,
+          "ratingSource": "ratings-export"
+        },
+        {
+          "position": 4,
+          "title": "Fight Club",
+          "year": 1999,
+          "url": "https://boxd.it/2a9q",
+          "rating": 4.0,
+          "ratingSource": "ratings-export"
+        },
+        {
+          "position": 5,
+          "title": "The Killer",
+          "year": 2023,
+          "url": "https://boxd.it/u6WE",
+          "rating": 4.0,
+          "ratingSource": "ratings-export"
+        },
+        {
+          "position": 6,
+          "title": "Zodiac",
+          "year": 2007,
+          "url": "https://boxd.it/27MO",
+          "rating": 3.0,
+          "ratingSource": "ratings-export"
+        },
+        {
+          "position": 7,
+          "title": "Gone Girl",
+          "year": 2014,
+          "url": "https://boxd.it/6hQu",
+          "rating": 3.0,
+          "ratingSource": "ratings-export"
+        },
+        {
+          "position": 8,
+          "title": "The Curious Case of Benjamin Button",
+          "year": 2008,
+          "url": "https://boxd.it/23Fk",
+          "rating": 3.0,
+          "ratingSource": "ratings-export"
+        },
+        {
+          "position": 9,
+          "title": "Panic Room",
+          "year": 2002,
+          "url": "https://boxd.it/2490",
+          "rating": 3.0,
+          "ratingSource": "ratings-export"
+        },
+        {
+          "position": 10,
+          "title": "The Game",
+          "year": 1997,
+          "url": "https://boxd.it/26vC",
+          "rating": 3.0,
+          "ratingSource": "ratings-export"
+        },
+        {
+          "position": 11,
+          "title": "Mank",
+          "year": 2020,
+          "url": "https://boxd.it/mIuC",
+          "rating": 3.0,
+          "ratingSource": "ratings-export"
+        },
+        {
+          "position": 12,
+          "title": "The Further Adventures of Cliff Booth",
+          "year": 2025,
+          "url": "https://letterboxd.com/film/the-further-adventures-of-cliff-booth/",
+          "rating": 4,
+          "ratingSource": "owner-confirmed"
+        },
+        {
+          "position": 13,
+          "title": "Alien³",
+          "year": 1992,
+          "url": "https://letterboxd.com/film/alien-3/",
+          "rating": 2,
+          "ratingSource": "owner-confirmed"
+        }
+      ],
+      "totalRank": 7,
+      "averageRank": 10
     },
     {
       "id": "wes-anderson",
@@ -968,7 +1086,7 @@
           "ratingSource": "ratings-export"
         }
       ],
-      "totalRank": 7,
+      "totalRank": 8,
       "averageRank": 12
     },
     {
@@ -1062,110 +1180,8 @@
           "ratingSource": "diary"
         }
       ],
-      "totalRank": 8,
+      "totalRank": 9,
       "averageRank": 2
-    },
-    {
-      "id": "fincher",
-      "name": "David Fincher",
-      "listUrl": "https://boxd.it/qdtGG",
-      "filmArticle": "The Social Network",
-      "count": 11,
-      "total": 39.0,
-      "average": 3.5454545454545454,
-      "fiveStars": 1,
-      "films": [
-        {
-          "position": 1,
-          "title": "The Social Network",
-          "year": 2010,
-          "url": "https://boxd.it/17ue",
-          "rating": 5.0,
-          "ratingSource": "ratings-export"
-        },
-        {
-          "position": 2,
-          "title": "Se7en",
-          "year": 1995,
-          "url": "https://boxd.it/29zs",
-          "rating": 4.0,
-          "ratingSource": "ratings-export"
-        },
-        {
-          "position": 3,
-          "title": "The Girl with the Dragon Tattoo",
-          "year": 2011,
-          "url": "https://boxd.it/2Pa",
-          "rating": 4.0,
-          "ratingSource": "ratings-export"
-        },
-        {
-          "position": 4,
-          "title": "Fight Club",
-          "year": 1999,
-          "url": "https://boxd.it/2a9q",
-          "rating": 4.0,
-          "ratingSource": "ratings-export"
-        },
-        {
-          "position": 5,
-          "title": "The Killer",
-          "year": 2023,
-          "url": "https://boxd.it/u6WE",
-          "rating": 4.0,
-          "ratingSource": "ratings-export"
-        },
-        {
-          "position": 6,
-          "title": "Zodiac",
-          "year": 2007,
-          "url": "https://boxd.it/27MO",
-          "rating": 3.0,
-          "ratingSource": "ratings-export"
-        },
-        {
-          "position": 7,
-          "title": "Gone Girl",
-          "year": 2014,
-          "url": "https://boxd.it/6hQu",
-          "rating": 3.0,
-          "ratingSource": "ratings-export"
-        },
-        {
-          "position": 8,
-          "title": "The Curious Case of Benjamin Button",
-          "year": 2008,
-          "url": "https://boxd.it/23Fk",
-          "rating": 3.0,
-          "ratingSource": "ratings-export"
-        },
-        {
-          "position": 9,
-          "title": "Panic Room",
-          "year": 2002,
-          "url": "https://boxd.it/2490",
-          "rating": 3.0,
-          "ratingSource": "ratings-export"
-        },
-        {
-          "position": 10,
-          "title": "The Game",
-          "year": 1997,
-          "url": "https://boxd.it/26vC",
-          "rating": 3.0,
-          "ratingSource": "ratings-export"
-        },
-        {
-          "position": 11,
-          "title": "Mank",
-          "year": 2020,
-          "url": "https://boxd.it/mIuC",
-          "rating": 3.0,
-          "ratingSource": "ratings-export"
-        }
-      ],
-      "totalRank": 8,
-      "averageRank": 7
     },
     {
       "id": "weir",
@@ -1643,7 +1659,7 @@
         }
       ],
       "totalRank": 14,
-      "averageRank": 10
+      "averageRank": 9
     },
     {
       "id": "richie",
@@ -1982,6 +1998,6 @@
       "averageRank": 15
     }
   ],
-  "filmCount": 216,
-  "totalStars": 759.0
+  "filmCount": 218,
+  "totalStars": 765.0
 }

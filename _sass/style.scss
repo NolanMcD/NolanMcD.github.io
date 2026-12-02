@@ -443,6 +443,13 @@ html[data-theme="dark"] .archive-project { --archive-accent: #84d0d9; }
 .route-label { margin: 0; color: $muted; font-size: .7rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
 .strava-frame { min-height: 160px; overflow: hidden; border: 1px solid $line; border-radius: 12px; background: #f6f6f4; box-shadow: 0 8px 22px rgba(7,59,76,.07); }
 .strava-frame noscript a { display: block; padding: 1rem; }
+.route-videos { margin-top: 1.5rem; }
+.route-videos h4 { margin: 0 0 .75rem; font-size: 1rem; }
+.route-video-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 1rem; }
+.route-video { min-width: 0; margin: 0; }
+.route-video-player { aspect-ratio: 16 / 9; overflow: hidden; border-radius: 12px; background: #073b4c; }
+.route-video-player iframe { display: block; width: 100%; height: 100%; border: 0; }
+.route-video figcaption { padding-top: .5rem; font-size: .9rem; line-height: 1.4; }
 .expedition-next { margin: 2rem 0 1rem; padding: clamp(1.5rem, 5vw, 3rem); border-radius: 16px; text-align: center; background: #e5f2ef; }
 .expedition-next h2 { margin: .2rem 0 .5rem; color: #073b4c; }
 .expedition-next .button { margin-top: 1rem; }

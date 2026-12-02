@@ -39,7 +39,7 @@ def read_list(path):
     return metadata[3], list(csv.DictReader(io.StringIO(text[start:])))
 
 
-def build(source_dir, ratings_path):
+def build(source_dir, ratings_path, include_owner_additions=True):
     with ratings_path.open(encoding='utf-8-sig', newline='') as stream:
         ratings = list(csv.DictReader(stream))
     by_url = {r['Letterboxd URI'].rstrip('/'): r for r in ratings}
@@ -76,6 +76,17 @@ def build(source_dir, ratings_path):
             films.append(dict(position=int(row['Position']), title=row['Name'], year=int(row['Year']),
                               url=row['URL'], rating=rating, ratingSource=source))
         films.sort(key=lambda f: f['position'])
+        # Added by Nolan on December 1, 2026; their relative list order is not yet known.
+        if slug == 'fincher' and include_owner_additions:
+            additions = [
+                ('The Further Adventures of Cliff Booth', 2025, 'https://letterboxd.com/film/the-further-adventures-of-cliff-booth/', 4),
+                ('Alien³', 1992, 'https://letterboxd.com/film/alien-3/', 2),
+            ]
+            existing = {key(f['title'], f['year']) for f in films}
+            for title, year, url, rating in additions:
+                if key(title, year) not in existing:
+                    films.append(dict(position=len(films) + 1, title=title, year=year,
+                                      url=url, rating=rating, ratingSource='owner-confirmed'))
         total = sum(f['rating'] for f in films)
         directors.append(dict(id=slug, name=name, listUrl=list_url, filmArticle=film_article,
                               count=len(films), total=total, average=total / len(films),
@@ -89,7 +100,7 @@ def build(source_dir, ratings_path):
             director[metric + 'Rank'] = rank
             previous = director[metric]
     directors.sort(key=lambda d: (-d['total'], -d['average'], d['name']))
-    return dict(asOf='2026-11-05', directors=directors,
+    return dict(asOf='2026-12-01', directors=directors,
                 filmCount=sum(d['count'] for d in directors),
                 totalStars=sum(d['total'] for d in directors))
 
