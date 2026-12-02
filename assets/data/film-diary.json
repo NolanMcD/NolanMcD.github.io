@@ -1,5 +1,55 @@
 [
     {
+        "id":  "rss:letterboxd-review-1612133283",
+        "syncId":  "letterboxd-review-1612133283",
+        "title":  "Alien³",
+        "year":  1992,
+        "rating":  2,
+        "review":  "Its way too long. The ending is a mess too. The characters all look the same it\u0027s hard to tell them apart. Ripley and Charles Dance are the only entertaining characters.",
+        "wordCount":  31,
+        "publishedDate":  "2026-12-02",
+        "watchedDate":  "2026-12-01",
+        "rewatch":  false,
+        "url":  "https://letterboxd.com/nolanmcd/film/alien-3/",
+        "tmdbId":  "8077",
+        "tags":  [
+
+                 ],
+        "viewingSources":  [
+
+                           ],
+        "awardTags":  [
+
+                      ],
+        "awardTagsReliable":  false,
+        "origin":  "rss"
+    },
+    {
+        "id":  "rss:letterboxd-review-1611897574",
+        "syncId":  "letterboxd-review-1611897574",
+        "title":  "The Further Mis-Adventures of Cliff Booth",
+        "year":  2026,
+        "rating":  4,
+        "review":  "Yum hamburger",
+        "wordCount":  2,
+        "publishedDate":  "2026-12-02",
+        "watchedDate":  "2026-12-01",
+        "rewatch":  false,
+        "url":  "https://letterboxd.com/nolanmcd/film/the-further-mis-adventures-of-cliff-booth/",
+        "tmdbId":  "1457866",
+        "tags":  [
+
+                 ],
+        "viewingSources":  [
+
+                           ],
+        "awardTags":  [
+
+                      ],
+        "awardTagsReliable":  false,
+        "origin":  "rss"
+    },
+    {
         "id":  "rss:letterboxd-review-1609495621",
         "syncId":  "letterboxd-review-1609495621",
         "title":  "Limelight",
