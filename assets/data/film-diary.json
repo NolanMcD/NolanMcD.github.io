@@ -1,5 +1,55 @@
 [
     {
+        "id":  "rss:letterboxd-review-1613388291",
+        "syncId":  "letterboxd-review-1613388291",
+        "title":  "Before Sunrise",
+        "year":  1995,
+        "rating":  4,
+        "review":  "Finally got to watch this, they really found everything fun to do in Vienna its enthralling.",
+        "wordCount":  16,
+        "publishedDate":  "2026-12-03",
+        "watchedDate":  "2026-12-02",
+        "rewatch":  false,
+        "url":  "https://letterboxd.com/nolanmcd/film/before-sunrise/",
+        "tmdbId":  "76",
+        "tags":  [
+
+                 ],
+        "viewingSources":  [
+
+                           ],
+        "awardTags":  [
+
+                      ],
+        "awardTagsReliable":  false,
+        "origin":  "rss"
+    },
+    {
+        "id":  "rss:letterboxd-review-1613267405",
+        "syncId":  "letterboxd-review-1613267405",
+        "title":  "Crimes and Misdemeanors",
+        "year":  1989,
+        "rating":  3,
+        "review":  "I liked it but the Woody Allen of it all",
+        "wordCount":  10,
+        "publishedDate":  "2026-12-03",
+        "watchedDate":  "2026-12-02",
+        "rewatch":  false,
+        "url":  "https://letterboxd.com/nolanmcd/film/crimes-and-misdemeanors/",
+        "tmdbId":  "11562",
+        "tags":  [
+
+                 ],
+        "viewingSources":  [
+
+                           ],
+        "awardTags":  [
+
+                      ],
+        "awardTagsReliable":  false,
+        "origin":  "rss"
+    },
+    {
         "id":  "rss:letterboxd-review-1612133283",
         "syncId":  "letterboxd-review-1612133283",
         "title":  "Alien³",
@@ -1750,18 +1800,18 @@
         "origin":  "rss"
     },
     {
-        "id":  "rss:letterboxd-review-1454944495",
-        "syncId":  "letterboxd-review-1454944495",
+        "id":  "rss:letterboxd-review-1454671943",
+        "syncId":  "letterboxd-review-1454671943",
         "title":  "Cape Fear",
-        "year":  1991,
-        "rating":  4,
-        "review":  "Oh yeah, way more effecting than the original. Dials it up in just about every way. The frantic pace of the 1st act, the devil like presence of Cady, an added touch of moral and ethical ambiguity. Everything down the the nature and storm sounds of the end credits just works wonders for me.",
-        "wordCount":  54,
+        "year":  1962,
+        "rating":  3,
+        "review":  "It’s a solid noir with good tension building but the climax it a little too long and drawn out for me",
+        "wordCount":  21,
         "publishedDate":  "2026-08-17",
-        "watchedDate":  "2026-08-17",
+        "watchedDate":  "2026-08-16",
         "rewatch":  false,
-        "url":  "https://letterboxd.com/nolanmcd/film/cape-fear-1991/",
-        "tmdbId":  "1598",
+        "url":  "https://letterboxd.com/nolanmcd/film/cape-fear/",
+        "tmdbId":  "11349",
         "tags":  [
 
                  ],
@@ -1775,18 +1825,18 @@
         "origin":  "rss"
     },
     {
-        "id":  "rss:letterboxd-review-1454671943",
-        "syncId":  "letterboxd-review-1454671943",
+        "id":  "rss:letterboxd-review-1454944495",
+        "syncId":  "letterboxd-review-1454944495",
         "title":  "Cape Fear",
-        "year":  1962,
-        "rating":  3,
-        "review":  "It’s a solid noir with good tension building but the climax it a little too long and drawn out for me",
-        "wordCount":  21,
+        "year":  1991,
+        "rating":  4,
+        "review":  "Oh yeah, way more effecting than the original. Dials it up in just about every way. The frantic pace of the 1st act, the devil like presence of Cady, an added touch of moral and ethical ambiguity. Everything down the the nature and storm sounds of the end credits just works wonders for me.",
+        "wordCount":  54,
         "publishedDate":  "2026-08-17",
-        "watchedDate":  "2026-08-16",
+        "watchedDate":  "2026-08-17",
         "rewatch":  false,
-        "url":  "https://letterboxd.com/nolanmcd/film/cape-fear/",
-        "tmdbId":  "11349",
+        "url":  "https://letterboxd.com/nolanmcd/film/cape-fear-1991/",
+        "tmdbId":  "1598",
         "tags":  [
 
                  ],
