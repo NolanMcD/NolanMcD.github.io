@@ -1,0 +1,172 @@
+[
+  {
+    "title": "The gentle introduction",
+    "drinks": [
+      {
+        "day": 1,
+        "name": "Mocha",
+        "expect": "Chocolatey, like hot chocolate with a shot of coffee."
+      },
+      {
+        "day": 2,
+        "name": "Vanilla latte",
+        "expect": "Sweet, creamy, and mild."
+      },
+      {
+        "day": 3,
+        "name": "Caramel latte",
+        "expect": "Sweet with a toasted caramel flavor."
+      },
+      {
+        "day": 4,
+        "name": "Honey latte",
+        "expect": "A floral sweetness."
+      },
+      {
+        "day": 5,
+        "name": "Regular latte",
+        "expect": "Mostly milk, with the coffee easier to taste."
+      },
+      {
+        "day": 6,
+        "name": "Oat milk latte",
+        "expect": "Creamy with a slightly nutty taste."
+      },
+      {
+        "day": 7,
+        "name": "Almond milk latte",
+        "expect": "Lighter and nuttier."
+      }
+    ]
+  },
+  {
+    "title": "Traditional coffee drinks",
+    "drinks": [
+      {
+        "day": 8,
+        "name": "Café au lait",
+        "expect": "Brewed coffee with warm milk."
+      },
+      {
+        "day": 9,
+        "name": "Cappuccino",
+        "expect": "Foamy, with a richer coffee flavor."
+      },
+      {
+        "day": 10,
+        "name": "Flat white",
+        "expect": "Velvety and coffee-forward."
+      },
+      {
+        "day": 11,
+        "name": "Breve",
+        "expect": "Rich espresso with half-and-half."
+      },
+      {
+        "day": 12,
+        "name": "Café con leche",
+        "expect": "Cuban-style coffee with milk."
+      },
+      {
+        "day": 13,
+        "name": "Cortadito",
+        "expect": "Sweet Cuban coffee cut with a little milk."
+      },
+      {
+        "day": 14,
+        "name": "Cortado",
+        "expect": "Roughly equal parts espresso and milk."
+      }
+    ]
+  },
+  {
+    "title": "Cold coffee",
+    "drinks": [
+      {
+        "day": 15,
+        "name": "Iced vanilla latte",
+        "expect": "Sweet and refreshing."
+      },
+      {
+        "day": 16,
+        "name": "Iced latte",
+        "expect": "Cold, creamy, and unsweetened."
+      },
+      {
+        "day": 17,
+        "name": "Iced mocha",
+        "expect": "Chocolate milk meets coffee."
+      },
+      {
+        "day": 18,
+        "name": "Iced coffee with milk and sugar",
+        "expect": "Classic everyday iced coffee."
+      },
+      {
+        "day": 19,
+        "name": "Cold brew with milk",
+        "expect": "Smooth and less acidic-tasting."
+      },
+      {
+        "day": 20,
+        "name": "Vietnamese iced coffee",
+        "expect": "Rich coffee sweetened with condensed milk."
+      },
+      {
+        "day": 21,
+        "name": "Black cold brew",
+        "expect": "Smooth coffee without milk or sugar."
+      }
+    ]
+  },
+  {
+    "title": "Coffee, more directly",
+    "drinks": [
+      {
+        "day": 22,
+        "name": "Drip coffee with cream and sugar",
+        "expect": "Classic American coffee."
+      },
+      {
+        "day": 23,
+        "name": "Drip coffee with milk only",
+        "expect": "Mild but unsweetened."
+      },
+      {
+        "day": 24,
+        "name": "Light roast black coffee",
+        "expect": "Often fruity and bright."
+      },
+      {
+        "day": 25,
+        "name": "Medium roast black coffee",
+        "expect": "Often balanced and rounded."
+      },
+      {
+        "day": 26,
+        "name": "Dark roast black coffee",
+        "expect": "Bold and roasted."
+      },
+      {
+        "day": 27,
+        "name": "Americano",
+        "expect": "Espresso diluted with hot water."
+      },
+      {
+        "day": 28,
+        "name": "Traditional macchiato",
+        "expect": "Espresso with a touch of milk foam."
+      },
+      {
+        "day": 29,
+        "name": "Cuban cafecito",
+        "expect": "Strong, concentrated, and sweet."
+      },
+      {
+        "day": 30,
+        "name": "Espresso",
+        "expect": "Coffee in its concentrated form."
+      }
+    ]
+  }
+]

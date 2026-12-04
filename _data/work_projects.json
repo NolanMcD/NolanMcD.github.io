@@ -1,5 +1,13 @@
 [
   {
+    "title": "30 Days of Coffee",
+    "url": "/projects/coffee-tasting/",
+    "summary": "A beginner's coffee tasting experiment, from a first mocha to straight espresso, with a five-star diary for finding your morning order.",
+    "tags": ["project", "life"],
+    "labels": ["Coffee", "Miami", "Tasting diary"],
+    "status": "30-day experiment"
+  },
+  {
     "title": "Seattle Search",
     "url": "/projects/seattle-search/",
     "summary": "A working plan for finding a full-time role and preparing for life in the Seattle area.",
