@@ -1,5 +1,30 @@
 [
     {
+        "id":  "rss:letterboxd-review-1614578245",
+        "syncId":  "letterboxd-review-1614578245",
+        "title":  "Ray Gunn",
+        "year":  2026,
+        "rating":  4,
+        "review":  "I enjoyed it but good god you can see everything coming from a mile away. The animation is a little generic too. I still liked the story even though it was predictable. Voice performances were good, and sci fi was fun. When Brad Bird gets to direct a creative action sequence he’s on point. I wish the setting was more like Coruscant from Andor and less like Coruscant from Attack of the Clones.",
+        "wordCount":  73,
+        "publishedDate":  "2026-12-04",
+        "watchedDate":  "2026-12-03",
+        "rewatch":  false,
+        "url":  "https://letterboxd.com/nolanmcd/film/ray-gunn/",
+        "tmdbId":  "940009",
+        "tags":  [
+
+                 ],
+        "viewingSources":  [
+
+                           ],
+        "awardTags":  [
+
+                      ],
+        "awardTagsReliable":  false,
+        "origin":  "rss"
+    },
+    {
         "id":  "rss:letterboxd-review-1613388291",
         "syncId":  "letterboxd-review-1613388291",
         "title":  "Before Sunrise",
@@ -112,31 +137,6 @@
         "rewatch":  false,
         "url":  "https://letterboxd.com/nolanmcd/film/limelight/",
         "tmdbId":  "28971",
-        "tags":  [
-
-                 ],
-        "viewingSources":  [
-
-                           ],
-        "awardTags":  [
-
-                      ],
-        "awardTagsReliable":  false,
-        "origin":  "rss"
-    },
-    {
-        "id":  "rss:letterboxd-review-1600450955",
-        "syncId":  "letterboxd-review-1600450955",
-        "title":  "I Play Rocky",
-        "year":  2026,
-        "rating":  3,
-        "review":  "It’s funny and the guy absolutely nails Stallone but I was a little bored. It was very similar to “The Offer”",
-        "wordCount":  21,
-        "publishedDate":  "2026-11-24",
-        "watchedDate":  "2026-11-23",
-        "rewatch":  false,
-        "url":  "https://letterboxd.com/nolanmcd/film/i-play-rocky/",
-        "tmdbId":  "1286656",
         "tags":  [
 
                  ],
