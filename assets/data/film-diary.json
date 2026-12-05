@@ -1,5 +1,30 @@
 [
     {
+        "id":  "rss:letterboxd-review-1615403090",
+        "syncId":  "letterboxd-review-1615403090",
+        "title":  "La Bola Negra",
+        "year":  2026,
+        "rating":  3,
+        "review":  "I gotta know how they shot those scenes on the mountains. The movie looks great and the struture is well paced. Maybe it\u0027s just because they\u0027re both foreign films that are almost three hours and have come out in consecutive years but it reminded me a lot of The Secret Agent out of Brazil last year I would say I prefer that to this.",
+        "wordCount":  64,
+        "publishedDate":  "2026-12-05",
+        "watchedDate":  "2026-12-04",
+        "rewatch":  false,
+        "url":  "https://letterboxd.com/nolanmcd/film/la-bola-negra/",
+        "tmdbId":  "1422041",
+        "tags":  [
+
+                 ],
+        "viewingSources":  [
+
+                           ],
+        "awardTags":  [
+
+                      ],
+        "awardTagsReliable":  false,
+        "origin":  "rss"
+    },
+    {
         "id":  "rss:letterboxd-review-1614578245",
         "syncId":  "letterboxd-review-1614578245",
         "title":  "Ray Gunn",
