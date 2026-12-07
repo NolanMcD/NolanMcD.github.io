@@ -1,0 +1,11 @@
+{% assign screenplay = include.screenplay %}
+<article class="screenplay-entry">
+  {% if screenplay.poster %}
+    <a class="screenplay-poster" href="{{ screenplay.url | relative_url }}"><img src="{{ screenplay.poster | relative_url }}" alt="{{ screenplay.title | escape }} poster" width="100" height="150" loading="lazy"></a>
+  {% endif %}
+  <div class="screenplay-copy">
+    {% if screenplay.label %}<p class="eyebrow">{{ screenplay.label | escape }}</p>{% endif %}
+    <h3><a href="{{ screenplay.url | relative_url }}">{{ screenplay.title | escape }}</a></h3>
+    {% if screenplay.credits %}<p class="screenplay-meta">{{ screenplay.credits | join: '<br>' }}</p>{% endif %}
+  </div>
+</article>

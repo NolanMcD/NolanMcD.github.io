@@ -23,6 +23,9 @@ collections:
   blood_manatees:
     output: true
     permalink: /blood-manatees/scene/:name/
+  screenplay_pages:
+    output: true
+    permalink: /screenplays/:name/
 
 markdown: kramdown
 kramdown:
@@ -64,6 +67,11 @@ defaults:
     values:
       layout: blood-manatees-scene
       sitemap: false
+  - scope:
+      path: ""
+      type: screenplay_pages
+    values:
+      layout: screenplay
 
 exclude:
   - Wooden medal rack with blank purple bib.png
@@ -79,6 +87,8 @@ exclude:
   - assets/screenplays/The Broken Sword.docx
   - tmp
   - README.md
+  - AGENTS.md
+  - screenplays
   - Gemfile
   - Gemfile.lock
   - reviews.csv

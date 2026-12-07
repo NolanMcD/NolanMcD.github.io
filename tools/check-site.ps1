@@ -45,7 +45,7 @@ foreach ($file in $jsonFiles) {
 
 Write-Host "Checking posts and front matter..."
 $contentFiles = @($repositoryFiles | Where-Object {
-    $_.Name -ne 'README.md' -and (Get-RelativePath $_.FullName) -match '^(_posts|_drafts)/[^/]+\.md$|^pages/[^/]+\.(md|html)$|^[^/]+\.md$'
+    $_.Name -notin @('README.md', 'AGENTS.md') -and (Get-RelativePath $_.FullName) -match '^(_posts|_drafts)/[^/]+\.md$|^pages/[^/]+\.(md|html)$|^[^/]+\.md$'
 })
 foreach ($file in $contentFiles) {
     $relative = Get-RelativePath $file.FullName

@@ -635,7 +635,7 @@ html[data-theme="dark"] .archive-project { --archive-accent: #84d0d9; }
 .screenplay-entry { display: flex; align-items: flex-start; gap: 1.5rem; padding: 1.5rem 0; border-top: 1px solid $line; }
 .screenplay-copy { min-width: 0; }
 .screenplays-page .eyebrow { margin-bottom: .4rem; font-size: .7rem; letter-spacing: .09em; }
-.screenplay-entry h2 { margin: 0 0 .5rem; font-family: Georgia, "Times New Roman", serif; font-size: 1.5rem; line-height: 1.25; }
+.screenplay-entry h3 { margin: 0 0 .5rem; font-family: Georgia, "Times New Roman", serif; font-size: 1.5rem; line-height: 1.25; }
 .screenplay-meta { margin: 0 0 .75rem; color: $muted; font-size: .875rem; line-height: 1.6; }
 .screenplay-poster { display: block; flex: 0 0 100px; border-radius: 4px; overflow: hidden; }
 .screenplay-poster img { display: block; width: 100%; height: auto; }
@@ -647,7 +647,7 @@ html[data-theme="dark"] .archive-project { --archive-accent: #84d0d9; }
 @media (max-width: 520px) {
   .screenplay-entry { gap: 1rem; padding: 1.25rem 0; }
   .screenplay-poster { flex-basis: 72px; }
-  .screenplay-entry h2 { font-size: 1.25rem; }
+  .screenplay-entry h3 { font-size: 1.25rem; }
 }
 
 

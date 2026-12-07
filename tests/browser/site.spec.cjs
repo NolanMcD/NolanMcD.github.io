@@ -11,6 +11,27 @@ async function fits(page, scope = page) {
     { message: 'The page must not require horizontal scrolling' }).toBeLessThanOrEqual(1);
 }
 
+test('screenplay editions link to PDFs without replacing the interactive draft', async ({ page, request }) => {
+  await page.goto('/screenplays/');
+  const interactive = page.getByRole('link', { name: 'Enter the current draft' });
+  await expect(interactive).toHaveAttribute('href', '/blood-manatees/');
+  await fits(page);
+
+  for (const [section, title, pdf] of [
+    ['Completed', 'The Broken Sword', '/assets/screenplays/the-broken-sword.pdf'],
+    ['Unfinished', 'Blood Manatees', '/assets/screenplays/generated/blood-manatees.pdf']
+  ]) {
+    await page.getByRole('region', { name: section }).getByRole('link', { name: title }).click();
+    await expect(page.getByRole('heading', { level: 1, name: title })).toBeVisible();
+    await expect(page.getByRole('link', { name: 'Read screenplay PDF' })).toHaveAttribute('href', pdf);
+    const response = await request.get(pdf);
+    expect(response.ok()).toBeTruthy();
+    expect((await response.body()).subarray(0, 5).toString()).toBe('%PDF-');
+    await fits(page);
+    await page.goBack();
+  }
+});
+
 test('Writing & Projects combines filters, resets, and restores browser history', async ({ page }) => {
   await page.goto('/projects/');
   const cards = page.locator('#archive-stream > article');

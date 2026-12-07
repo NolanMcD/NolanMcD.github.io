@@ -95,6 +95,11 @@ jobs:
       - name: Build Jekyll site
         run: bundle exec jekyll build --strict_front_matter
 
+      - name: Generate and verify screenplay PDFs
+        run: |
+          python3 -m pip install -r tools/screenplay-requirements.txt
+          python3 tools/build-screenplays.py --site _site
+
       - name: Check built navigation links
         run: python3 tools/check-navigation.py _site
 

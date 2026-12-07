@@ -3,6 +3,8 @@
   <a href="{{ '/' | relative_url }}">Home</a><span aria-hidden="true">/</span>
   {% if page.collection == 'posts' %}
     {% if page.layout == 'review' %}<a href="{{ '/reviews/' | relative_url }}">Movies</a>{% else %}<a href="{{ '/projects/' | relative_url }}">Writing &amp; Projects</a>{% endif %}<span aria-hidden="true">/</span>
+  {% elsif page.collection == 'screenplay_pages' %}
+    <a href="{{ '/screenplays/' | relative_url }}">Screenplays</a><span aria-hidden="true">/</span>
   {% elsif page.url == '/reviews/diary/' %}
     <a href="{{ '/reviews/' | relative_url }}">Movies</a><span aria-hidden="true">/</span>
   {% elsif page.url contains '/resumes/' and page.url != '/resumes/' %}

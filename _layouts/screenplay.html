@@ -1,0 +1,11 @@
+---
+layout: page
+---
+{% assign pdf_root = '/assets/screenplays/' %}
+{% unless page.edition == 'legacy' %}
+  {% assign pdf_root = pdf_root | append: 'generated/' %}
+{% endunless %}
+{% assign slug = page.path | split: '/' | last | split: '.' | first %}
+{% assign pdf_url = pdf_root | append: slug | append: '.pdf' %}
+{{ content }}
+<a class="screenplay-read" href="{{ pdf_url | relative_url }}">Read screenplay <span>PDF</span></a>
