@@ -56,7 +56,9 @@ jobs:
       - name: Build and validate the full site
         if: steps.weather.outputs.changed == 'true'
         run: |
+          python -m pip install -r tools/screenplay-requirements.txt
           bundle exec jekyll build --strict_front_matter
+          python tools/build-screenplays.py --site _site
           python tools/check-navigation.py _site
           python tools/check-miami-weather.py _site
       - name: Commit validated report
