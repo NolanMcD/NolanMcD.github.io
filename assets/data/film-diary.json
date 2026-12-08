@@ -1,5 +1,55 @@
 [
     {
+        "id":  "rss:letterboxd-review-1620883565",
+        "syncId":  "letterboxd-review-1620883565",
+        "title":  "Before Sunset",
+        "year":  2004,
+        "rating":  4,
+        "review":  "Even better than the 1st one. They def have that magic",
+        "wordCount":  11,
+        "publishedDate":  "2026-12-08",
+        "watchedDate":  "2026-12-07",
+        "rewatch":  false,
+        "url":  "https://letterboxd.com/nolanmcd/film/before-sunset/",
+        "tmdbId":  "80",
+        "tags":  [
+
+                 ],
+        "viewingSources":  [
+
+                           ],
+        "awardTags":  [
+
+                      ],
+        "awardTagsReliable":  false,
+        "origin":  "rss"
+    },
+    {
+        "id":  "rss:letterboxd-review-1620964455",
+        "syncId":  "letterboxd-review-1620964455",
+        "title":  "Sea Urchins",
+        "year":  1929,
+        "rating":  3,
+        "review":  "Criterion finally updated their app to have an “all movies” section so now FINALLY I can find a 10 minute silent short French science film about Sea Urchins thank god",
+        "wordCount":  30,
+        "publishedDate":  "2026-12-08",
+        "watchedDate":  "2026-12-08",
+        "rewatch":  false,
+        "url":  "https://letterboxd.com/nolanmcd/film/sea-urchins-1929/",
+        "tmdbId":  "147211",
+        "tags":  [
+
+                 ],
+        "viewingSources":  [
+
+                           ],
+        "awardTags":  [
+
+                      ],
+        "awardTagsReliable":  false,
+        "origin":  "rss"
+    },
+    {
         "id":  "rss:letterboxd-review-1620450039",
         "syncId":  "letterboxd-review-1620450039",
         "title":  "Union County",
