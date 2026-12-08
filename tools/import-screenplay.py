@@ -73,6 +73,10 @@ def import_docx(document, output):
                     kind = "scene"
                 elif value.casefold() == "fade in:":
                     kind = "left"
+                    if blocks and blocks[0] == ("center", "Cast") and all(
+                        previous_kind in {"center", "action", "image"} for previous_kind, _ in blocks
+                    ):
+                        blocks.append(("break", ""))
                 elif style == "FadeOut" or (style == "Transition" and alignment != "left"
                                              and TRANSITION.fullmatch(value)):
                     kind = "right"
@@ -94,7 +98,9 @@ def import_docx(document, output):
 
     chunks = ["\n".join(header)]
     for kind, value in blocks:
-        if kind in {"dialogue", "paren"} and chunks and chunks[-1].startswith("cue: "):
+        if kind == "break":
+            chunks.append("break")
+        elif kind in {"dialogue", "paren"} and chunks[-1].startswith("cue: "):
             chunks[-1] += f"\n{kind}: {value}"
         else:
             chunks.append(f"{kind}: {value}")

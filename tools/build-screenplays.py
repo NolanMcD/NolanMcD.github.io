@@ -86,6 +86,7 @@ class ScreenplayPDF:
         self.source = source
         self.pdf.setTitle(metadata["title"][0])
         self.page = 0
+        self.in_scene = False
         self.y = 474
         for line in [metadata["title"][0].upper(), *metadata["subtitle"]]:
             for row in self.rows("center", line):
@@ -96,11 +97,16 @@ class ScreenplayPDF:
                 self.draw(*row)
 
     def new_page(self):
+        if self.in_scene:
+            self.pdf.setFont(FONT, SIZE)
+            self.pdf.drawRightString(RIGHT, BOTTOM - 2 * LEADING, "(CONTINUED)")
         self.pdf.showPage()
         self.page += 1
         self.pdf.setFont(FONT, SIZE)
         if self.page > 1:
             self.pdf.drawRightString(RIGHT, 749, f"{self.page}.")
+        if self.in_scene:
+            self.pdf.drawString(LEFT, TOP + 2 * LEADING, "CONTINUED:")
         self.y = TOP
 
     def draw(self, kind, text):
@@ -146,6 +152,9 @@ class ScreenplayPDF:
         while len(rows) > self.room():
             # Reserve a line for (MORE) and keep parentheticals with what follows.
             limit = self.room() - 1
+            if len(rows) - limit == 1 and limit > 2 and rows[limit - 2][0] == "dialogue":
+                # Leave two spoken lines on the next page when possible.
+                limit -= 1
             while limit > 0 and rows[limit - 1][0] == "paren":
                 limit -= 1
             if limit <= 0:
@@ -183,6 +192,8 @@ class ScreenplayPDF:
             i += 1
             if kind == "break":
                 if i < len(blocks) and self.y != TOP:
+                    if blocks[i][0] == "scene":
+                        self.in_scene = False
                     self.new_page()
                 continue
             if kind == "image":
@@ -207,7 +218,13 @@ class ScreenplayPDF:
                             j += 1
                         if j < len(blocks) and blocks[j][0] == "dialogue":
                             keep_next += min(3, len(self.rows(*blocks[j])))
+                if kind == "scene":
+                    self.in_scene = False
                 self.paragraph(rows, keep_next)
+                if kind == "scene":
+                    self.in_scene = True
+                elif kind == "right":
+                    self.in_scene = False
             self.y -= LEADING
         self.pdf.save()
 

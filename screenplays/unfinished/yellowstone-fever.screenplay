@@ -14,6 +14,8 @@ action: Mutch – 23. Mute. Likes to ski and cook. Follows orders but rarely loo
 
 action: May – 19. Hard working and naïve. Misses home and is always cold. Lost sheep.
 
+break
+
 left: fade in:
 
 action: OVER BLACK: BASED ON A TRUE INCIDENT FROM LEE H. WHITTLESEY’S BOOK “DEATH IN YELLOWSTONE.”
@@ -49,9 +51,6 @@ dialogue: I’m taking the corner bed by the window.
 cue: Britton
 dialogue: Hold on privates, before you do anything I want to make sure we are well provisioned. This is a month’s stay and the next supply run isn’t for 2 weeks. If we don’t have enough better to know now.
 
-cue: [CONT’D]
-
-cue: Britton (Cont’d)
 dialogue: CUNNINGHAM! CARROLL! Check the stock room, Mutch and May! Unpack the supply bags. I’ll be in my quarters.
 
 action: The Sargeant enters his room and shuts the door firmly behind him.
