@@ -457,3 +457,78 @@ dialogue: Good morning gentlemen, I have made a positive ID on the male from den
 
 cue: Harkness
 dialogue: He’s the CEO of Wiig
+
+cue: Al
+dialogue: So he’s a big shot. Who is the woman?
+
+cue: Dr. Jones
+dialogue: Still no positive ID on her, but they both died before the fire from carbon monoxide poisoning.
+
+cue: Harkness
+dialogue: Al, come off it. We gotta solve this quick. The FBI is already here.
+
+cue: Al
+dialogue: I just got the case this morning. Relax, would ya?
+
+cue: Harkness
+dialogue: Well, we gotta hand it off to a task force. We need to do news conferences, and the press is gonna be on our ass. Now what do you got?
+
+action: Agent Calley moves around the bodies.
+
+cue: Ethan
+dialogue: Actually, Captain, might I propose something? Detective Morel has already been on the case a day without knowing who the victim is. I find in high-profile cases like this a little objectivity goes a long way.
+
+action: He turns to address Al.
+
+cue: Ethan
+dialogue: We discussed as you were getting here that you are without a partner currently.
+
+cue: Al
+paren: (slightly taken aback, confused)
+dialogue: Yeah, he just transferr—
+
+cue: Ethan
+dialogue: Excellent! I happen to be without a partner at this present moment as well. I think we could make a solid team here.
+
+cue: Harkness
+dialogue: I don’t know. It’s not protocol to have interagency partnerships. The press—
+
+cue: Ethan
+dialogue: This is an assassination of a high-profile industry leader. The press and public are going to be all over this. That can be a problem for efficient investigations. What I propose is that Detective Morel, who I understand from our conversation to be one of your best detectives, and I, the top investigator for the FBI, work together to actually solve this case. While you do what the public expects of us: form a task force, speak to the media. The FBI will provide another figurehead. Provided this sounds good to you, Detective.
+
+cue: Al
+dialogue: Fine by me. Captain?
+
+cue: Harkness
+dialogue: Okay, I will get a task force assembled for you. Tell the field office to call me.
+
+cue: Ethan
+dialogue: Dr. Jones, anything else to add?
+
+cue: Dr. Jones
+dialogue: I’ll call you if we get a DNA match on the woman, but the fire destroyed most of the evidence.
+
+action: Al and Ethan walk off.
+
+cue: Ethan
+dialogue: Let’s go to the crime lab.
+
+scene: INT. CRIME LAB - TECHNOLOGY LAB - NIGHT
+
+cue: Ethan
+dialogue: So obviously this was a thoroughly planned assassination, staged and everything. He wants to kill the CEO and make it some kind of message. I wonder if he’ll even send letters to the police. If he does, he’d be really stupid, but this guy doesn’t really strike me as stupid. But I think what we need to do first is to find the abduction site. So let’s find Biggings’s car. Surely it’s a newer model and has a tracker.
+
+cue: Al
+dialogue: Yes, and it looks like we can access it. His car is at the Vista View Hotel.
+
+cue: Ethan
+dialogue: It seems like an odd choice; it’s not that nice a hotel.
+
+cue: Al
+dialogue: Maybe the killer picked it, and this was some sort of blackmail meet.
+
+cue: Ethan
+dialogue: Then who’s the woman?
+
+cue: Al
+dialogue: Alright, well, let’s go down there and find out.
