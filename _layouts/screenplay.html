@@ -9,3 +9,6 @@ layout: page
 {% assign pdf_url = pdf_root | append: slug | append: '.pdf' %}
 {{ content }}
 <a class="screenplay-read" href="{{ pdf_url | relative_url }}">Read screenplay <span>PDF</span></a>
+{% if page.disclaimer %}
+  <p><small>{{ page.disclaimer | escape }}</small></p>
+{% endif %}
